@@ -1,20 +1,20 @@
-Add Process,additiv,drilling 2 (manual),drilling 1 (manual),disassembly screwing 1,disassembly screwing 2,assembly screwing 1,disassembly screwing 1 (manual),disassembly screwing 2 (manual),milling 1,milling 2,milling 3,milling 4,milling (manual),thermoprocess (manual),assembly screwing 1 (manual),assembly screwing 2 (manual),turning
-additiv,0,,,1000,1000,1000,,,20000,20000,20000,20000,,,,,4000
-drilling 1 (manual),100000,0,100,,,,200,200,,,,,1000,1000,1000,1000,
-drilling 2 (manual),100000,100,0,,,,200,200,,,,,1000,1000,1000,1000,
-disassembly screwing 2,100000,,,0,100,100,,,20000,20000,20000,20000,,,,,4000
-disassembly screwing 2,100000,,,100,0,100,,,20000,20000,20000,20000,,,,,4000
-assembly screwing 1,100000,,,100,100,0,,,20000,20000,20000,20000,,,,,4000
-disassembly screwing 1 (manual),100000,200,200,,,,0,100,,,,,1000,1000,1000,1000,
-disassembly screwing 2 (manual),100000,200,200,,,,100,0,,,,,1000,1000,1000,1000,
-milling 1,100000,,,1000,1000,1000,,,0,100,100,100,,,,,4000
-milling 2,100000,,,1000,1000,1000,,,100,0,100,100,,,,,4000
-milling 3,100000,,,1000,1000,1000,,,100,100,0,100,,,,,4000
-milling 4,100000,,,1000,1000,1000,,,100,100,100,0,,,,,4000
-milling (manual),100000,400,400,,,,400,400,,,,,0,,,,
-thermoprocess (manual),100000,400,400,,,,400,400,,,,,,0,1000,1000,
-assembly screwing 1 (manual),100000,400,400,,,,400,400,,,,,1000,1000,0,,
-assembly screwing 2 (manual),100000,400,400,,,,400,400,,,,,1000,1000,,0,
-turning,100000,,,1000,1000,1000,,,20000,20000,20000,20000,,,,,0
-empty,100000,400,400,1000,1000,1000,400,400,20000,20000,20000,20000,1000,1000,1000,1000,4000
+Add Process,additiv,drilling 2 (manual),drilling 1 (manual),disassembly screwing 1,disassembly screwing 2,assembly screwing 1,disassembly screwing 1 (manual),disassembly screwing 2 (manual),milling 1,milling 2,milling 3,milling 4,milling (manual),thermoprocess (manual),assembly screwing 1 (manual),assembly screwing 2 (manual),turning,inspection
+additiv,0,,,1000,1000,1000,,,20000,20000,20000,20000,,,,,4000,
+drilling 1 (manual),100000,0,100,,,,200,200,,,,,1000,1000,1000,1000,,
+drilling 2 (manual),100000,100,0,,,,200,200,,,,,1000,1000,1000,1000,,
+disassembly screwing 2,100000,,,0,100,100,,,20000,20000,20000,20000,,,,,4000,
+disassembly screwing 2,100000,,,100,0,100,,,20000,20000,20000,20000,,,,,4000,
+assembly screwing 1,100000,,,100,100,0,,,20000,20000,20000,20000,,,,,4000,
+disassembly screwing 1 (manual),100000,200,200,,,,0,100,,,,,1000,1000,1000,1000,,
+disassembly screwing 2 (manual),100000,200,200,,,,100,0,,,,,1000,1000,1000,1000,,
+milling 1,100000,,,1000,1000,1000,,,0,100,100,100,,,,,4000,
+milling 2,100000,,,1000,1000,1000,,,100,0,100,100,,,,,4000,
+milling 3,100000,,,1000,1000,1000,,,100,100,0,100,,,,,4000,
+milling 4,100000,,,1000,1000,1000,,,100,100,100,0,,,,,4000,
+milling (manual),100000,400,400,,,,400,400,,,,,0,,,,,
+thermoprocess (manual),100000,400,400,,,,400,400,,,,,,0,1000,1000,,
+assembly screwing 1 (manual),100000,400,400,,,,400,400,,,,,1000,1000,0,,,
+assembly screwing 2 (manual),100000,400,400,,,,400,400,,,,,1000,1000,,0,,
+turning,100000,,,1000,1000,1000,,,20000,20000,20000,20000,,,,,0,
+empty,100000,400,400,1000,1000,1000,400,400,20000,20000,20000,20000,1000,1000,1000,1000,4000,0
 
